@@ -75,7 +75,7 @@ export const action = actionGeneric;
  * Define an action that is only accessible from other Convex functions (but not from the client).
  *
  * @param func - The function. It receives an {@link ActionCtx} as its first argument.
- * @returns The wrapped function. Import this function from `convex/http.js` and route it to hook it up.
+ * @returns The wrapped function. Include this as an `export` to name it and make it accessible.
  */
 export const internalAction = internalActionGeneric;
 
